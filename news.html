@@ -1,26 +1,28 @@
+
 <!DOCTYPE html>
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website</title>
+    <title>Новини факультету</title>
+
+    <link rel="stylesheet" href="./css/main.css">
     <link rel="shortcut icon" href="./image/logo.png" type="image/x-icon">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Roboto', sans-serif; margin: 0; padding: 0; }
-        footer { background: #333; color: white; text-align: center; padding: 15px; margin-top: 40px; }
-    </style>
 </head>
+
 <body>
 
     <header class="header">
         <div class="wrapper">
             <div class="header__wrapper">
+
                 <div class="wrapper__logo">
                     <a href="./index.html" class="wrapper__logo-link">
-                        <img src="./image/logo.png" alt="logo" class="wrapper__logo-pic" width="64" height="64">
+                        <img src="./image/logo.png" alt="Логотип факультету" class="wrapper__logo-pic" width="64" height="64">
                     </a>
                 </div>
 
@@ -40,9 +42,36 @@
                         </li>
                     </ul>
                 </nav>
+
             </div>
         </div>
     </header>
+
+    <main>
+        <h1>Новини факультету</h1>
+
+        <div class="news-container">
+
+            <article class="news-card">
+                <img src="./image/news1.jpg" alt="Навчання студентів">
+                <h2>Освітні можливості для студентів</h2>
+                <p>Студенти факультету отримують нові можливості для професійного розвитку та вдосконалення своїх навичок.</p>
+            </article>
+
+            <article class="news-card">
+                <img src="./image/news2.jpg" alt="Студентський захід">
+                <h2>Творчі заходи факультету</h2>
+                <p>На факультеті регулярно проводяться заходи, які допомагають студентам обмінюватися ідеями та досвідом.</p>
+            </article>
+
+            <article class="news-card">
+                <img src="./image/news3.jpg" alt="Студентська робота">
+                <h2>Розвиток творчих навичок</h2>
+                <p>Студенти працюють над власними проєктами та презентують результати своєї творчої діяльності.</p>
+            </article>
+
+        </div>
+    </main>
 
     <footer>
         <p>&copy; 2026 Факультет</p>
@@ -50,4 +79,5 @@
 
 </body>
 </html>
+
 

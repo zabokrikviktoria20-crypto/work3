@@ -1,52 +1,117 @@
+
 <!DOCTYPE html>
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website</title>
+    <title>Навчання</title>
+
+    <link rel="stylesheet" href="./css/main.css">
     <link rel="shortcut icon" href="./image/logo.png" type="image/x-icon">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Roboto', sans-serif; margin: 0; padding: 0; }
-        footer { background: #333; color: white; text-align: center; padding: 15px; margin-top: 40px; }
-    </style>
 </head>
+
 <body>
 
-    <header class="header">
-        <div class="wrapper">
-            <div class="header__wrapper">
-                <div class="wrapper__logo">
-                    <a href="./index.html" class="wrapper__logo-link">
-                        <img src="./image/logo.png" alt="logo" class="wrapper__logo-pic" width="64" height="64">
-                    </a>
-                </div>
-
-                <nav class="header__nav">
-                    <ul class="header__list-menu">
-                        <li class="header__item">
-                            <a href="./index.html" class="header__link">Головна</a>
-                        </li>
-                        <li class="header__item">
-                            <a href="./news.html" class="header__link">Новини</a>
-                        </li>
-                        <li class="header__item">
-                            <a href="./education.html" class="header__link">Навчання</a>
-                        </li>
-                        <li class="header__item">
-                            <a href="./contacts.html" class="header__link">Контакти</a>
-                        </li>
-                    </ul>
-                </nav>
+<header class="header">
+    <div class="wrapper">
+        <div class="header__wrapper">
+            <div class="wrapper__logo">
+                <a href="./index.html">
+                    <img src="./image/logo.png" alt="Логотип факультету" class="wrapper__logo-pic" width="64" height="64">
+                </a>
             </div>
-        </div>
-    </header>
 
-    <footer>
-        <p>&copy; 2026 Факультет</p>
-    </footer>
+            <nav class="header__nav">
+                <ul class="header__list-menu">
+                    <li class="header__item"><a href="./index.html" class="header__link">Головна</a></li>
+                    <li class="header__item"><a href="./news.html" class="header__link">Новини</a></li>
+                    <li class="header__item"><a href="./education.html" class="header__link">Навчання</a></li>
+                    <li class="header__item"><a href="./contacts.html" class="header__link">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<main>
+    <h1>Розклад занять</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>День</th>
+                <th>Дата</th>
+                <th>Час</th>
+                <th>Дисципліна</th>
+                <th>Викладач</th>
+                <th>Тип</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr><td>Понеділок</td><td>—</td><td colspan="4">Занять немає</td></tr>
+
+            <tr>
+                <td rowspan="5">Вівторок</td>
+                <td rowspan="5">27.10–01.12</td>
+                <td>12:55–14:15</td>
+                <td>Проєктування</td>
+                <td>Барабаш В.А.</td>
+                <td>Лабораторна</td>
+            </tr>
+            <tr><td>14:30–15:50</td><td>Проєктування</td><td>Барабаш В.А.</td><td>Лабораторна</td></tr>
+            <tr><td>08:00–09:20</td><td>Дизайн-дослідження</td><td>Пономаренко О.В.</td><td>Лабораторна</td></tr>
+            <tr><td>09:35–10:55</td><td>Дизайн-дослідження / Комп’ютерні технології</td><td>Пономаренко О.В. / Брянцев О.А.</td><td>Лабораторна</td></tr>
+            <tr><td>11:25–12:45</td><td>Комп’ютерні технології</td><td>Брянцев О.А.</td><td>Лабораторна</td></tr>
+
+            <tr>
+                <td rowspan="3">Середа</td>
+                <td rowspan="3">28.10–02.12</td>
+                <td>12:55–14:15</td>
+                <td>Шрифти</td>
+                <td>Потапенко М.В.</td>
+                <td>Лабораторна</td>
+            </tr>
+            <tr><td>14:30–15:50</td><td>Шрифти</td><td>Потапенко М.В.</td><td>Лабораторна</td></tr>
+            <tr><td>09:35–10:55</td><td>Комп’ютерні технології</td><td>Брянцев О.А.</td><td>Лабораторна</td></tr>
+
+            <tr>
+                <td rowspan="5">Четвер</td>
+                <td rowspan="5">29.10–03.12</td>
+                <td>08:00–09:20</td>
+                <td>Дизайн-дослідження</td>
+                <td>Пономаренко О.В.</td>
+                <td>Лабораторна</td>
+            </tr>
+            <tr><td>09:35–10:55</td><td>Дизайн-дослідження</td><td>Пономаренко О.В.</td><td>Лабораторна</td></tr>
+            <tr><td>11:25–12:45</td><td>Рисунок</td><td>Рашевська А.А.</td><td>Лабораторна</td></tr>
+            <tr><td>12:55–14:15</td><td>Живопис / Рисунок</td><td>Тарлінська К.Є. / Рашевська А.А.</td><td>Лабораторна</td></tr>
+            <tr><td>14:30–15:50</td><td>Живопис / Рисунок</td><td>Тарлінська К.Є. / Рашевська А.А.</td><td>Лабораторна</td></tr>
+
+            <tr><td>П’ятниця</td><td>—</td><td colspan="4">Занять немає</td></tr>
+
+            <tr>
+                <td rowspan="2">Субота</td>
+                <td rowspan="2">31.10–05.12</td>
+                <td>09:35–10:55</td>
+                <td>Захист</td>
+                <td>Щипанова О.О.</td>
+                <td>Лекція</td>
+            </tr>
+            <tr><td>11:25–12:45</td><td>Технології</td><td>Панасенко Є.В.</td><td>Лекція</td></tr>
+
+            <tr><td>Неділя</td><td>—</td><td colspan="4">Занять немає</td></tr>
+        </tbody>
+    </table>
+</main>
+
+<footer>
+    <p>&copy; 2026 Факультет</p>
+</footer>
 
 </body>
 </html>

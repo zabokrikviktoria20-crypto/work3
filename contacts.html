@@ -1,17 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website</title>
+    <title>Контакти</title>
+    <link rel="stylesheet" href="./css/main.css">
     <link rel="shortcut icon" href="./image/logo.png" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Roboto', sans-serif; margin: 0; padding: 0; }
-        footer { background: #333; color: white; text-align: center; padding: 15px; margin-top: 40px; }
-    </style>
 </head>
 <body>
 
@@ -43,6 +41,31 @@
             </div>
         </div>
     </header>
+
+    <main>
+        <h1>Зворотний зв'язок</h1>
+
+        <form action="#" method="post">
+            <label for="name">Ваше ім'я:</label>
+            <input type="text" id="name" name="name" placeholder="Введіть ім'я" required>
+
+            <label for="email">Електронна пошта:</label>
+            <input type="email" id="email" name="email" placeholder="Введіть email" required>
+
+            <label for="subject">Тема повідомлення:</label>
+            <select id="subject" name="subject" required>
+                <option value="">Оберіть тему</option>
+                <option value="question">Запитання</option>
+                <option value="suggestion">Пропозиція</option>
+                <option value="other">Інше</option>
+            </select>
+
+            <label for="message">Повідомлення:</label>
+            <textarea id="message" name="message" rows="5" placeholder="Введіть повідомлення" required></textarea>
+
+            <button type="submit">Надіслати</button>
+        </form>
+    </main>
 
     <footer>
         <p>&copy; 2026 Факультет</p>
